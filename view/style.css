@@ -1,0 +1,70 @@
+/* style.css - Tema Moderno para TechStore */
+
+/* 1. Fundo geral da aplicação */
+.root {
+    -fx-background-color: #f4f6f8; /* Cinza bem clarinho, moderno */
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* 2. Estilização dos Botões Gerais */
+.button {
+    -fx-background-color: #0078d7; /* Azul Windows 10/11 */
+    -fx-text-fill: white;
+    -fx-background-radius: 5px; /* Bordas arredondadas */
+    -fx-padding: 8 15 8 15; /* Espaçamento interno */
+    -fx-cursor: hand;
+}
+
+/* Efeito quando passa o mouse em cima (Hover) */
+.button:hover {
+    -fx-background-color: #005a9e; /* Azul mais escuro */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+/* Efeito quando clica */
+.button:pressed {
+    -fx-background-color: #004275;
+}
+
+/* 3. Estilização Específica para Botão de "Sucesso" (Adicionar) */
+.botao-sucesso {
+    -fx-background-color: #28a745; /* Verde Sucesso */
+}
+
+
+.botao-sucesso:hover {
+    -fx-background-color: #218838;
+}
+
+/* 4. Estilização das Labels (Textos) */
+.label {
+    -fx-text-fill: #333333;
+}
+
+/* 5. Estilização da Tabela */
+.table-view {
+    -fx-base: transparent;
+    -fx-control-inner-background: white;
+    -fx-background-color: white;
+    -fx-table-cell-border-color: transparent;
+    -fx-table-header-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 2); /* Sombra suave */
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e1e4e8;
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 35px; /* Altura do cabeçalho */
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #555555;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+}

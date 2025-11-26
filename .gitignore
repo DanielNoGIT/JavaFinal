@@ -1,0 +1,13 @@
+# Arquivos compilados (não devem ir pro GitHub)
+*.class
+bin/
+out/
+
+# Arquivos temporários do VS Code e Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Se você não quiser enviar a pasta do SDK do JavaFX (recomendado não enviar arquivos gigantes)
+# Mas se o professor pediu o projeto "pronto para rodar", talvez precise deixar.
+# Por padrão, vamos ignorar a pasta binária de saída:

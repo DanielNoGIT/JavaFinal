@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch LojaApp", // Nome da classe principal
+            "request": "launch",
+            "mainClass": "main.LojaApp",    // nome da classe 'main'
+            "vmArgs": [
+                "--module-path",
+                "C:/JavaFX/javafx-sdk-21.0.9/lib",  // Caminho para a biblioteca JavaFX
+                "--add-modules",
+                "javafx.controls,javafx.fxml"
+            ]
+        }
+    ]
+}
