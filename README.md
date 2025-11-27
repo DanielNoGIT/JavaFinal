@@ -1,78 +1,37 @@
-# 🛒 Sistema de Loja Online - POO Java
+Como rodar em seu computador!!!
 
-## 📚 Sobre o Projeto
+Guia de Instalação e Execução
+Este projeto utiliza JavaFX com gerenciamento manual de bibliotecas. Para executar em sua máquina, siga os passos:
 
-Este é um projeto educacional completo que demonstra todos os conceitos fundamentais de **Programação Orientada a Objetos** em Java.
+Passo 1: Pré-requisitos Certifique-se de ter instalado:
 
-### 🎯 Conceitos Aplicados
+JDK 21
 
-- ✅ **Encapsulamento** - Atributos privados com getters/setters
-- ✅ **Composição** - ItemPedido TEM-UM Produto
-- ✅ **Collections** - HashMap e ArrayList para gerenciar dados
-- ✅ **Exceptions** - Tratamento robusto de erros
-- ✅ **Clean Code** - Código limpo e bem documentado
+JavaFX SDK 21 (Baixe a versão SDK e descompacte em uma pasta de fácil acesso).
+IMPORTANTE!!! 
+Ajuste o caminho nos arquivos launch.json e settings.json para onde você descompactou a pasta do JAvaFX!!!
+Mais explicações sobre isso a baixo!
 
-## 🏗️ Estrutura do Projeto
+VS Code com as extensões Java instaladas.
 
-```
-sistema-loja/
-├── EstoqueInsuficienteException.java
-├── Produto.java
-├── Cliente.java
-├── ItemPedido.java
-├── Pedido.java
-├── Loja.java
-├── Main.java
-└── README.md
-```
+Passo 2: Clonar e Abrir
 
-## 🚀 Como Compilar e Executar
+Baixe ou clone este repositório.
 
-### Pré-requisitos
-- Java JDK 8 ou superior instalado
-- Terminal ou Prompt de Comando
+Abra a pasta do projeto no VS Code.
 
-### Passo a Passo
+Passo 3: Configurar o Caminho do JavaFX (Importante!) Como o caminho para a biblioteca JavaFX muda de computador para computador, você precisa apontar onde ela está na sua máquina:
 
-1. **Navegue até o diretório do projeto:**
-```bash
-cd sistema-loja
-```
+No VS Code, abra o arquivo .vscode/launch.json.
 
-2. **Compile todos os arquivos Java:**
-```bash
-javac *.java
-```
+Localize a linha dentro de "vmArgs" que aponta para o javafx-sdk.
 
-3. **Execute a aplicação:**
-```bash
-java Main
-```
+Altere o caminho para onde VOCÊ descompactou o JavaFX SDK no seu computador.
 
-## 📖 O que o Sistema Faz
+Exemplo: De: "C:/Users/Daniel/Downloads/javafx-sdk-21/lib" Para: "C:/SeuUsuario/Caminho/Para/javafx-sdk-21/lib"
 
-1. Cadastra produtos com controle de estoque
-2. Registra clientes
-3. Cria pedidos com múltiplos itens
-4. Valida estoque antes de processar pedidos
-5. Gera relatórios de pedidos e estoque
+Passo 4: Executar
 
-## 💡 Cenários de Teste Incluídos
+Abra o arquivo LojaApp.java.
 
-- ✅ Pedido bem-sucedido com estoque suficiente
-- ❌ Pedido cancelado por estoque insuficiente
-- 📊 Relatórios de estoque e pedidos
-
-## 🎓 Aprendizado
-
-Este projeto foi desenvolvido como parte do curso **POO Java** e demonstra boas práticas de programação:
-
-- Validação de dados
-- Tratamento de exceções
-- Uso apropriado de coleções
-- Código limpo e legível
-- Comentários técnicos explicativos
-
----
-
-**Desenvolvido com ❤️ para fins educacionais**
+Pressione F5 ou vá na aba "Run and Debug" e clique no Play.
